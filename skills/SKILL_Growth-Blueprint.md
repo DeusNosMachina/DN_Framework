@@ -155,7 +155,8 @@ Dimensional color coding is structural, not decorative:
 | Yellow | 7D | #D4A017 | Execution, build, manifestation |
 | Teal | 8D | #1A9E96 | Systems, loops, recursion |
 | Black | 9D | #1A1A2E | Exploration, risk, unknown |
-| Red | — | #CC2936 | Shadow OVERLAY only — red outline/border, never red-filled |
+| Red outline | — | #CC2936 | Shadow OVERLAY on any color. The artifact keeps its own fill |
+| Red fill | — | #CC2936 | STOP: don't proceed until this is addressed. Not a Shadow tag |
 
 ### Artifact Formatting Rules
 
@@ -166,18 +167,22 @@ Artifacts (stickies/signals) are the atomic units of the board. How they're writ
 **Tag by WHAT IT IS, not WHERE IT LIVES.** An artifact's dimensional color reflects the artifact's own nature:
 - 💗 A purpose statement is 1D (pink) whether it appears in Section 1 or Section 9
 - 🔵 A validated data point is 2D (blue) whether it sits in KPIs or Brand Identity
-- 🟩 A defining decision is 5D (green) wherever it shows up
+- 🟩 "This is who we are" is 5D (green) wherever it shows up: the one choice made out of infinite possibilities. An ordinary commitment is 5D nested in the color of what it does
 - 🟨 A shipped deliverable is 7D (yellow) regardless of which section tracks it
 
 **The full spectrum is always available in every section.** Don't limit a Brand Identity session to 5D artifacts. A brand section might contain 🔵2D market validation, 🟣3D ecosystem context, 🟧6D partnership bridges, and 🔴shadow risks — alongside the 🟩5D identity artifacts.
 
-**Shadow = red outline, NOT red fill.** Shadow artifacts retain their dimensional color with a red border/outline. A shadow-tagged 3D artifact is violet with a red border — the dimensional identity persists, the shadow orientation is overlaid. This ensures shadow is visually distinct without requiring a parallel color system.
+**The color is the dominant dimension.** Most artifacts carry more than one. Choose the color for what the artifact mainly does, and name the runner-up when it is close. When a participant picks the color, it is their claim: use what they said to learn what they meant.
+
+**Labels translate, they never redefine.** Rename the colors in the client's own words as the audience needs. The dimensional reading stays the framework's unless the facilitator directs otherwise. An unlabeled artifact is unsorted and open to a suggestion.
+
+**Shadow = red outline, NOT red fill.** Shadow is cross-dimensional: artifacts retain their dimensional color with a red border/outline. A shadow-tagged 3D artifact is violet with a red border — the dimensional identity persists, the shadow orientation is overlaid. This ensures shadow is visually distinct without requiring a parallel color system. A fully red sticky is a different mark: stop, and don't proceed until this is addressed.
 
 **Mismatches are signal.** When a 7D (manifestation/yellow) artifact appears in a Section 2 (Brand Identity) exercise, that's interesting — the brand is already manifesting something concrete. When a 1D (spark/pink) artifact appears in Section 12 (Go-to-Market), the execution plan still has unresolved purpose questions. These mismatches reveal where the board's intelligence is actually concentrated vs. where the template expected it.
 
 ### Signal Lock 🔒
 
-The moment an artifact achieves convergence across all three pillars — emotionally resonant (Heart), logically irrefutable (Truth), contextually connected (Nuance). Signal Lock is a **human judgment only**. Simulations may identify candidates but the attestation requires conscious human confirmation. Once locked, the artifact earns structural weight — other artifacts orient around it.
+The moment an artifact achieves convergence across all three pillars — emotionally resonant (Heart), logically irrefutable (Truth), contextually connected (Nuance). Signal Lock is a **human judgment only**. Simulations may identify candidates but the attestation requires conscious human confirmation. Once locked, the artifact earns structural weight — other artifacts orient around it. A lock says this is essential and should not or cannot change. It is not a decision by itself and it proves nothing: when other artifacts contradict a locked one, tell the facilitator privately and cite them. Only the facilitator changes a locked artifact or its lock, and rewording one means asking again whether the lock holds.
 
 ### Key Linkages
 

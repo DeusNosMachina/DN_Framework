@@ -66,9 +66,10 @@ Apply the accompanying structured artifact (sticky note) system to maintain clar
 | 🟨 Yellow | 7D | What manifests — Execution, Build, Implementation | — |
 | 🟦 Teal | 8D | What improves itself — Systems, Loops, Recursion | — |
 | ⬛ Black | 9D | What's unknown — Exploration, Risk, Chaos, Mystery | — |
-| 🔴 Red | *n/a* | What requires urgent change — Imminent Threat | — |
+| 🔴 Red, filled | *n/a* | Stop — don't proceed until this is addressed | — |
+| 🔴 Red, outline only | *any* | Shadow — an overlay on the artifact's own color, at any dimension | — |
 
-**Note for AI:** 3D and 4D share Violet intentionally — this is an architectural decision documented in the Kernel (§2). Shadow artifacts retain their dimensional color with a dark red overlay as visual differentiator (see Kernel §8.2, color_system note).
+**Note for AI:** 3D and 4D share Violet intentionally — this is an architectural decision documented in the Kernel (§2). Shadow artifacts retain their dimensional color with a dark red outline as visual differentiator (see Kernel §8.2, color_system note). A fully red sticky is not a Shadow tag: it means stop. Green is identity, "this is who we are"; an ordinary commitment is 5D nested in the color of what it does. Teams may rename the colors in their own words. The rename never changes the dimension.
 
 ### Transition Markers
 
